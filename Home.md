@@ -11,6 +11,8 @@ For the purposes of [Semantic Versioning](http://www.semver.org/) the Public API
   - [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs)
   - [RouteTableBuilder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteTableBuilder.cs)
   - [RouteDispatchBuilder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteDispatchBuilder.cs)
+  - [IServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRouteResolver.cs)
+  - [Route](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/Route.cs)
   - [IServiceRequestBinder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRequestBinder.cs)
   - [IServiceMethodInvocation](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceMethodInvocation.cs)
-  - [IServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRouteResolver.cs)
+
