@@ -10,6 +10,7 @@ For the purposes of [Semantic Versioning](http://www.semver.org/) the Public API
   - [RouteRegistrarFactory](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrarFactory.cs)
   - [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs)
   - [RouteTableBuilder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteTableBuilder.cs)
+  - [RouteTable](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteTable.cs)
   - [RouteDispatchBuilder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteDispatchBuilder.cs)
   - [IServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRouteResolver.cs)
   - [Route](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/Route.cs)
