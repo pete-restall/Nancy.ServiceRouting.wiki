@@ -100,7 +100,7 @@ There are more customisations available but they are all accessed via the [Route
 
 <a name="release2_1_0" />
 ### 4. Release 2.1.0 Changelog
-The significant change for Version 2.1.0 is support for Named Routes, which are useful for automatically building URIs from Routes without the need for magic strings to be scattered throughout code and Views.
+The significant change for Version 2.1.0 is support for Named Routes, which are useful for automatically building URIs from Routes without the need for magic path strings to be scattered throughout code and Views.
 * Added [NamedRouteAttribute](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/NamedRouteAttribute.cs) and associated boilerplate functionality to allow Named Routes
 * Updated all dependent NuGet packages to their latest versions
 
