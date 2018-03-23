@@ -7,8 +7,8 @@
 5. [Release 2.1.0 Changelog](#release2_1_0)
 6. [Release 2.0.0 Changelog](#release2_0_0)
 
-<a name="asyncMethods" />
 ### 1. Asynchronous Method Signatures
+<a name="asyncMethods" />
 The signatures of Service Methods that can be dispatched asynchronously are as follows:
 
 ```C#
