@@ -7,8 +7,9 @@
 5. [Release 2.1.0 Changelog](#release2_1_0)
 6. [Release 2.0.0 Changelog](#release2_0_0)
 
-### 1. Asynchronous Method Signatures
 <a name="asyncMethods" />
+
+### 1. Asynchronous Method Signatures
 The signatures of Service Methods that can be dispatched asynchronously are as follows:
 
 ```C#
@@ -38,6 +39,7 @@ Like their synchronous Service Method counterparts, asynchronous Service Methods
 All other method signatures will be routed synchronously (if they're supported), unless you inject your own semantics into the [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs) object graph as discussed below.
 
 <a name="injectingNancyContext" />
+
 ### 2. Injecting NancyContext into your Services
 Sometimes a [NancyContext](https://github.com/NancyFx/Nancy/blob/master/src/Nancy/NancyContext.cs)
 will be required by a Service that needs to get at Per-Request constructs
@@ -78,6 +80,7 @@ is effectively closed over as a Singleton for the duration of the Request
 until the IoC Child Container dies.
 
 <a name="customisingRegistrarSemantics" />
+
 ### 3. Customising RouteRegistrar Semantics
 The [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs) class provides the Facade by which the [Nancy.ServiceRouting](https://github.com/pete-restall/Nancy.ServiceRouting) library is hooked into [Nancy](https://github.com/NancyFx).  A default instance of the Facade can be created via [RouteRegistrarFactory](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrarFactory.cs).
 
@@ -100,16 +103,19 @@ Assuming it's been injected into your [NancyModule](https://github.com/NancyFx/N
 There are more customisations available but they are all accessed via the [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs).WithDispatchContext(...) method.
 
 <a name="release2_3_0" />
+
 ### 4. Release 2.3.0 Changelog
 Added support for Custom Verbs, which are useful for adding meaning to RESTful service requests.
 
 <a name="release2_1_0" />
+
 ### 5. Release 2.1.0 Changelog
 The significant change for Version 2.1.0 is support for Named Routes, which are useful for automatically building URIs from Routes without the need for magic path strings to be scattered throughout code and Views.
 * Added [NamedRouteAttribute](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/NamedRouteAttribute.cs) and associated boilerplate functionality to allow Named Routes
 * Updated all dependent NuGet packages to their latest versions
 
 <a name="release2_0_0" />
+
 ### 6. Release 2.0.0 Changelog
 Version 2.0.0 adds support for asynchronous routing but introduces some breaking changes.  Unless you have implemented your own [IServiceMethodInvocation](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceMethodInvocation.cs), [IServiceRequestBinder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRequestBinder.cs) or [IServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRouteResolver.cs) based on [RouteAttributeServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteAttributeServiceRouteResolver.cs) then you are unlikely to notice any differences from 1.0.0.
 
