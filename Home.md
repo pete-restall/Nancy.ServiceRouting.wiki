@@ -3,8 +3,9 @@
 1. [Asynchronous Method Signatures](#asyncMethods)
 2. [Injecting NancyContext into your Services](#injectingNancyContext)
 3. [Customising RouteRegistrar Semantics](#customisingRegistrarSemantics)
-4. [Release 2.1.0 Changelog](#release2_1_0)
-5. [Release 2.0.0 Changelog](#release2_0_0)
+4. [Release 2.3.0 Changelog](#release2_3_0)
+5. [Release 2.1.0 Changelog](#release2_1_0)
+6. [Release 2.0.0 Changelog](#release2_0_0)
 
 <a name="asyncMethods" />
 ### 1. Asynchronous Method Signatures
@@ -98,14 +99,18 @@ Assuming it's been injected into your [NancyModule](https://github.com/NancyFx/N
 
 There are more customisations available but they are all accessed via the [RouteRegistrar](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteRegistrar.cs).WithDispatchContext(...) method.
 
+<a name="release2_3_0" />
+### 4. Release 2.3.0 Changelog
+Added support for Custom Verbs, which are useful for adding meaning to RESTful service requests.
+
 <a name="release2_1_0" />
-### 4. Release 2.1.0 Changelog
+### 5. Release 2.1.0 Changelog
 The significant change for Version 2.1.0 is support for Named Routes, which are useful for automatically building URIs from Routes without the need for magic path strings to be scattered throughout code and Views.
 * Added [NamedRouteAttribute](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/NamedRouteAttribute.cs) and associated boilerplate functionality to allow Named Routes
 * Updated all dependent NuGet packages to their latest versions
 
 <a name="release2_0_0" />
-### 5. Release 2.0.0 Changelog
+### 6. Release 2.0.0 Changelog
 Version 2.0.0 adds support for asynchronous routing but introduces some breaking changes.  Unless you have implemented your own [IServiceMethodInvocation](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceMethodInvocation.cs), [IServiceRequestBinder](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRequestBinder.cs) or [IServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/IServiceRouteResolver.cs) based on [RouteAttributeServiceRouteResolver](https://github.com/pete-restall/Nancy.ServiceRouting/blob/master/Nancy.ServiceRouting/RouteAttributeServiceRouteResolver.cs) then you are unlikely to notice any differences from 1.0.0.
 
 The notable breaking changes are:
